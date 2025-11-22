@@ -1,0 +1,21 @@
+{
+  "name": "mhs-blog",
+  "version": "1.0.0",
+  "description": "A mern stack blogging platform.",
+  "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "apps/client",
+    "apps/server"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mern",
+    "react",
+    "express"
+  ],
+  "author": "Mehedi Hasan Shefat",
+  "license": "ISC"
+}
